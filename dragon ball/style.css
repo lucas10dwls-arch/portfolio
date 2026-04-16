@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: radial-gradient(circle at center, #1a237e, #000000);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #0d47a7, #1976d2);
+    color: white;
+    padding: 0 0 15px #0d47a1;
+}
+
+.logo{
+    color: #ff9800;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    transition: 0,3;
+    color: white;
+}
+
+.nav-links a:hover{
+    color: #ffeb3b;
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    justify-content: center;
+    flex: 1;
+}
+
+.card{
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0,3;
+    border: 2px solid #ff9800;
+    box-shadow: 0 0 10px #ff9800;
+}
+
+.card:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ffeb3b, 0 0 40px #ff9800, 0 0 60px #ff5722;
+}
+
+.card img{
+    width: 100%;
+}
+
+.card h2{
+    margin: 15px 0;
+    color: #ffeb3b;
+}
+
+.card p{
+    padding: 0 10px;
+    color: white;
+}
+
+.footer{
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to right, #0d47a1, #000)
+    color(#ffeb3b);
+    color: #ffeb3b;
+    box-shadow: 0 0 10px #0d47a1;
+}
+
+@media(max-whdth: 600px){
+    .menu{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.nav-links{
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+
+.card{
+    width: 90%;
+}
